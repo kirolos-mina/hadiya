@@ -6,26 +6,27 @@
   var DEFAULTS = {
     codeWord: "1234",
     gateHint: "اكتب الكلمة السرية",
-    envelopeScript: "happy new year",
+    envelopeScript: "هدية صغيرة",
     envelopeHint: "اضغط على الختم",
-    letterTitle: "my fav person",
+    letterTitle: "أغلى حد عندي",
     letterBody: "دي أول سطر في الرسالة.\nغيّر الكلام من ملف content.json.",
     letterButton: "أيامنا سوا",
-    since: "2023-07-27",
+    since: "2026-01-31T17:39:00+02:00",
+    sinceLabel: "من",
     countdownTitle: "بقائنا سوا",
     countdownNote: "وكل ثانية بتعدي بتقرّبنا أكتر",
     timelineTitle: "تواريخ مش هتنساها",
     timeline: [
-      { label: "أول مرة شوفتك فيها", date: "2023-05-21" },
-      { label: "أول خروجة ليا سوا", date: "2026-01-15" }
+      { label: "أول مرة قابلتها", date: "2026-01-31" },
+      { label: "أول عيد مع بعض", date: "2026-04-12" }
     ],
     music: "music.mp3",
     ending: "كل سنة وإنت معايا ❤️",
     againLabel: "اقرأها تاني"
   };
 
-  var MONTHS = ["January", "February", "March", "April", "May", "June",
-    "July", "August", "September", "October", "November", "December"];
+  var MONTHS = ["يناير", "فبراير", "مارس", "أبريل", "مايو", "يونيو",
+    "يوليو", "أغسطس", "سبتمبر", "أكتوبر", "نوفمبر", "ديسمبر"];
 
   var $ = function (id) { return document.getElementById(id); };
   var root = document.documentElement;
@@ -105,7 +106,7 @@
 
     /* since */
     var sinceEl = $("sinceLine");
-    sinceEl.textContent = (c.sinceLabel || "since") + " " + fmtDate(c.since, "");
+    sinceEl.textContent = (c.sinceLabel || "من") + " " + fmtDate(c.since, "");
 
     /* التواريخ */
     var list = $("tlList");

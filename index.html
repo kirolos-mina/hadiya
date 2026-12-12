@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#2a0711">
+<title>هدية</title>
+<meta name="description" content="هدية صغيرة على شكل جواب مقفول بكلمة سرية.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="هدية">
+<meta property="og:description" content="في حاجة مستنياك هنا ❤️">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Cairo:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="sky" id="sky" aria-hidden="true"></div>
+
+<!-- ============ 1. شاشة الكلمة السرية ============ -->
+<div class="gate" id="gate">
+  <div class="gate-envelope" aria-hidden="true">
+    <div class="gate-env-body">
+      <span class="gate-seal"></span>
+    </div>
+  </div>
+
+  <form class="gate-form" id="gateForm" autocomplete="off">
+    <label class="gate-hint" for="codeInput" id="gateHint">اكتب الكلمة السرية</label>
+    <div class="gate-row">
+      <input id="codeInput" name="code" type="text" inputmode="text" dir="ltr"
+             placeholder="secret word" aria-label="الكلمة السرية" spellcheck="false">
+      <button class="gate-go" type="submit" aria-label="دخول">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+    <p class="gate-error" id="gateError" role="alert"></p>
+  </form>
+</div>
+
+<!-- ============ 2. الظرف ============ -->
+<section class="screen env-screen" id="envScreen">
+  <div class="env" id="env">
+    <div class="env-back"></div>
+    <div class="env-sheet" aria-hidden="true"></div>
+    <div class="env-front"></div>
+    <div class="env-flap"></div>
+    <button class="seal" id="seal" aria-label="افتح الظرف">
+      <span class="seal-inner"></span>
+    </button>
+  </div>
+  <p class="env-script" id="envScript">happy new year</p>
+  <p class="env-hint" id="envHint">اضغط على الختم</p>
+</section>
+
+<!-- ============ 3. الجواب ============ -->
+<section class="screen letter-screen" id="letter">
+  <article class="paper">
+    <span class="paper-orn top" aria-hidden="true">❦</span>
+    <h1 class="paper-title" id="letterTitle" dir="ltr">my fav person</h1>
+    <div class="paper-body" id="letterBody"></div>
+    <span class="paper-orn bottom" aria-hidden="true">❦</span>
+  </article>
+  <button class="pill" id="toCount" type="button">
+    <span id="letterButton">أيامنا سوا</span>
+    <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+</section>
+
+<!-- ============ 4. العداد ============ -->
+<section class="screen count-screen" id="count">
+  <h2 class="section-title" id="countdownTitle">بقائنا سوا</h2>
+
+  <div class="clock" id="clock">
+    <div class="unit"><span class="num" id="cdDays">000</span><span class="lbl">DAYS</span></div>
+    <div class="unit"><span class="num" id="cdHours">00</span><span class="lbl">HOURS</span></div>
+    <div class="unit"><span class="num" id="cdMins">00</span><span class="lbl">MINT</span></div>
+    <div class="unit"><span class="num" id="cdSecs">00</span><span class="lbl">SEC</span></div>
+  </div>
+
+  <p class="since" id="sinceLine" dir="ltr">since 27 July 2023</p>
+  <p class="note" id="countdownNote">وكل ثانية بتعدي بتقرّبنا أكتر</p>
+</section>
+
+<!-- ============ 5. التواريخ ============ -->
+<section class="screen timeline-screen" id="timeline">
+  <h2 class="section-title" id="timelineTitle">تواريخ مش هتنساها</h2>
+  <ol class="tl" id="tlList"></ol>
+</section>
+
+<!-- ============ 6. النهاية ============ -->
+<section class="screen ending-screen" id="ending">
+  <p class="end-text" id="endText">كل سنة وإنت معايا ❤️</p>
+  <button class="pill ghost" id="again" type="button">اقرأها تاني</button>
+  <p class="credit" id="credit"></p>
+</section>
+
+<!-- أزرار عائمة -->
+<div class="controls" id="controls">
+  <button class="round" id="heartBtn" type="button" aria-label="قلوب">
+    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 20s-7-4.35-7-9.2A4.1 4.1 0 0 1 12 7.6 4.1 4.1 0 0 1 19 10.8C19 15.65 12 20 12 20z" fill="currentColor"/></svg>
+  </button>
+  <button class="round" id="musicBtn" type="button" aria-label="تشغيل الموسيقى" aria-pressed="false">
+    <span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+  </button>
+</div>
+
+<audio id="bgm" loop preload="auto" playsinline></audio>
+
+<script src="app.js"></script>
+</body>
+</html>

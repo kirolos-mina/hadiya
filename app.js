@@ -20,6 +20,16 @@
       { label: "أول مرة قابلتها", date: "2026-01-31" },
       { label: "أول عيد مع بعض", date: "2026-04-12" }
     ],
+    treeTitle: "شجرتنا",
+    treeNote: "كل صورة هنا وراها حكاية، ولسه في حكايات كتير جاية",
+    treePhotos: [
+      { src: "photos/tree-1.jpg", caption: "" },
+      { src: "photos/tree-2.jpg", caption: "" },
+      { src: "photos/tree-3.jpg", caption: "" },
+      { src: "photos/tree-4.jpg", caption: "" },
+      { src: "photos/tree-5.jpg", caption: "" },
+      { src: "photos/tree-6.jpg", caption: "" }
+    ],
     music: "music-christmas.mp3",
     ending: "كل سنة وإنت معايا ❤️",
     againLabel: "اقرأها تاني"
@@ -89,6 +99,8 @@
     setText("countdownTitle", c.countdownTitle);
     setText("countdownNote", c.countdownNote);
     setText("timelineTitle", c.timelineTitle);
+    setText("treeTitle", c.treeTitle);
+    setText("treeNote", c.treeNote);
     setText("endText", c.ending);
     setText("credit", c.credit || "");
 
@@ -203,8 +215,76 @@
   }
 
   /* ---------- ظهور تدريجي عند التمرير ---------- */
+  /* ---------- شجرة الكريسمس ---------- */
+  var TREE_SLOTS = [
+    { side: "l", top: 3, rot: -6 },
+    { side: "r", top: 11, rot: 5 },
+    { side: "l", top: 34, rot: 4 },
+    { side: "r", top: 42, rot: -5 },
+    { side: "l", top: 64, rot: -3 },
+    { side: "r", top: 68, rot: 6 }
+  ];
+
+  function polaroidCard(item, slot, delay) {
+    var card = document.createElement("figure");
+    card.className = "polaroid";
+
+    var clip = document.createElement("span");
+    clip.className = "clip";
+    clip.setAttribute("aria-hidden", "true");
+    card.appendChild(clip);
+
+    var img = document.createElement("img");
+    img.src = item.src;
+    img.alt = item.caption || "صورة على الشجرة";
+    img.loading = "lazy";
+    img.decoding = "async";
+    img.addEventListener("error", function () { card.remove(); });
+    card.appendChild(img);
+
+    if (item.caption) {
+      var cap = document.createElement("figcaption");
+      cap.textContent = item.caption;
+      card.appendChild(cap);
+    }
+
+    if (slot) {
+      card.classList.add(slot.side === "l" ? "slot-l" : "slot-r");
+      card.style.top = slot.top + "%";
+      card.style.setProperty("--rot", slot.rot + "deg");
+      card.style.transitionDelay = (delay * 90) + "ms";
+      card.style.zIndex = String(10 + slot.top);
+    }
+    return card;
+  }
+
+  function buildTree(list) {
+    var wrap = $("treePhotos");
+    var strip = $("treeStrip");
+    if (!wrap) return;
+    wrap.innerHTML = "";
+    if (strip) { strip.innerHTML = ""; strip.classList.remove("has"); }
+
+    var photos = (Array.isArray(list) ? list : DEFAULTS.treePhotos)
+      .filter(function (p) { return p && p.src; });
+
+    photos.slice(0, TREE_SLOTS.length).forEach(function (item, i) {
+      wrap.appendChild(polaroidCard(item, TREE_SLOTS[i], i));
+    });
+
+    var extras = photos.slice(TREE_SLOTS.length);
+    if (strip && extras.length) {
+      extras.forEach(function (item, i) {
+        var card = polaroidCard(item, null, 0);
+        card.style.setProperty("--rot", (i % 2 ? 4 : -4) + "deg");
+        strip.appendChild(card);
+      });
+      strip.classList.add("has");
+    }
+  }
+
   function observeReveals() {
-    var items = document.querySelectorAll(".paper, .tl li, .end-text");
+    var items = document.querySelectorAll(".paper, .tl li, .end-text, .tree-photos");
     if (!("IntersectionObserver" in window)) {
       Array.prototype.forEach.call(items, function (el) { el.classList.add("in"); });
       return;
@@ -289,6 +369,7 @@
 
     loadContent().then(function (c) {
       render(c);
+      buildTree(c.treePhotos);
       startCountdown(c.since || DEFAULTS.since);
       initMusic(c.music || DEFAULTS.music);
       wireGate(c);

@@ -21,6 +21,34 @@
       "date": "2026-04-12"
     }
   ],
+  "treeTitle": "شجرتنا",
+  "treeNote": "كل صورة هنا وراها حكاية، ولسه في حكايات كتير جاية",
+  "treePhotos": [
+    {
+      "src": "photos/tree-1.jpg",
+      "caption": ""
+    },
+    {
+      "src": "photos/tree-2.jpg",
+      "caption": ""
+    },
+    {
+      "src": "photos/tree-3.jpg",
+      "caption": ""
+    },
+    {
+      "src": "photos/tree-4.jpg",
+      "caption": ""
+    },
+    {
+      "src": "photos/tree-5.jpg",
+      "caption": ""
+    },
+    {
+      "src": "photos/tree-6.jpg",
+      "caption": ""
+    }
+  ],
   "music": "music-christmas.mp3",
   "ending": "كل سنة وإنت معايا ❤️",
   "againLabel": "اقرأها تاني",

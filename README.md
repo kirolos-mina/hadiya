@@ -37,7 +37,7 @@
 - أي صور زيادة بتظهر في شريط بيسحب جنب بعضه تحت الشجرة.
 - عشان تحط صوركم: حط ملفات الصور في فولدر `photos/` وحدّث الليستة في `content.json`.
   أحسن مقاس للصورة طولية (زي ٤٨٠×٦٠٠) عشان تطلع في الكارت زي البولارويد من غير قص غريب.
-- الصور الحالية صور عامة (رخصة CC0) مؤقتة لحد ما تحط صوركم مكانها.
+- الصور الحالية صوركم: ٨ صور، مقصوصة ٤:٥ ومصغّرة ٤٨٠×٦٠٠.
 
 ## الملفات
 
@@ -49,17 +49,6 @@
 - `music-christmas.mp3` — «Silent Night» بيانو هادي، Kevin MacLeod (incompetech.com)، رخصة CC BY 3.0.
   الرخصة بتطلب ذكر اسم الفنان، عشان كده السطر موجود في آخر الصفحة (حقل `credit` في content.json).
   لو حبيت تغيّر الأغنية، بدّل الملف وحُط اسم الأغنية والمصدر في `credit`.
-
-### مصادر الصور الحالية (CC0 1.0)
-
-- `photos/tree-1.jpg` — Ylanite Koppens — stocksnap.io/photo/christmas-tree-ISKYIY7QC9
-- `photos/tree-2.jpg` — rawpixel.com — rawpixel.com/image/5963612
-- `photos/tree-3.jpg` — rawpixel.com — rawpixel.com/image/6028974
-- `photos/tree-4.jpg` — rawpixel.com — rawpixel.com/image/6027379
-- `photos/tree-5.jpg` — rawpixel.com — rawpixel.com/image/5905072
-- `photos/tree-6.jpg` — Alina Kakshapati — wordpress.org/photos/photo/25668cbcad
-
-رخصة CC0 معناها إن الصور مجانية للاستخدام والتعديل من غير ذكر مصدر، والسطور دي للتوثيق بس.
 
 ## ملاحظة
 

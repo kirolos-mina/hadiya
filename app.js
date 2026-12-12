@@ -366,6 +366,8 @@
     if (again) again.addEventListener("click", function () {
       var env = $("env");
       env.classList.remove("open");
+      var envScreen = $("envScreen");
+      if (envScreen) envScreen.classList.remove("reveal");
       var gate = $("gate");
       gate.classList.remove("gone");
       root.classList.add("locked");

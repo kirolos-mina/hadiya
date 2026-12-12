@@ -451,6 +451,8 @@ body{
   font-family:var(--font-body);font-weight:300;font-size:11px;
   letter-spacing:.14em;color:rgba(230,199,147,.38);
   direction:ltr;unicode-bidi:isolate;
+  text-align:center;white-space:pre-line;line-height:1.65;
+  max-width:86%;margin-inline:auto;
 }
 
 /* ============ أزرار عائمة ============ */

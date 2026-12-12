@@ -89,7 +89,6 @@
     setText("countdownNote", c.countdownNote);
     setText("timelineTitle", c.timelineTitle);
     setText("endText", c.ending);
-    setText("againLabel", c.againLabel);
     setText("credit", c.credit || "");
 
     var againBtn = $("again");
@@ -285,7 +284,6 @@
   /* ---------- التشغيل ---------- */
   function boot() {
     buildSky();
-    observeReveals();
     initHearts();
     root.classList.add("locked");
 
@@ -296,6 +294,7 @@
       wireGate(c);
       wireEnvelope();
       wireNav();
+      observeReveals();
     });
   }
 
@@ -316,7 +315,8 @@
         error.classList.remove("show");
         gate.classList.add("gone");
         root.classList.remove("locked");
-        try { sessionStorage.setItem("hadiya.unlocked", "1"); } catch (err) {}
+        var envScreen = $("envScreen");
+        if (envScreen) envScreen.classList.add("reveal");
         window.scrollTo(0, 0);
       } else {
         error.textContent = c.gateError || "الكلمة مش صح، جرّب تاني";

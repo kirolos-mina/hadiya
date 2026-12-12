@@ -47,10 +47,19 @@
     {
       "src": "photos/tree-6.jpg",
       "caption": ""
+    },
+    {
+      "src": "photos/tree-7.jpg",
+      "caption": ""
+    },
+    {
+      "src": "photos/tree-8.jpg",
+      "caption": ""
     }
   ],
   "music": "music-christmas.mp3",
   "ending": "كل سنة وإنت معايا ❤️",
   "againLabel": "اقرأها تاني",
-  "credit": "♪ Silent Night · Kevin MacLeod\nincompetech.com · CC BY 3.0"
+  "credit": "♪ Silent Night · Kevin MacLeod\nincompetech.com · CC BY 3.0",
+  "treeCaption": "حطيت الصور دي عشان ملناش صور مع بعض 😂"
 }

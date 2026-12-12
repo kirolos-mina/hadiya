@@ -590,3 +590,12 @@ body{
   transform:rotate(var(--rot,-4deg));scroll-snap-align:center;
 }
 .tree-strip::-webkit-scrollbar{height:0}
+
+/* ---------- سطر فوق صور الشجرة ---------- */
+.tree-caption{
+  margin:6px 0 0;max-width:310px;text-align:center;
+  font-family:var(--font-body);font-weight:400;
+  font-size:14.5px;line-height:1.8;
+  color:rgba(246,221,164,.9);
+  text-shadow:0 0 12px rgba(255,214,150,.25);
+}

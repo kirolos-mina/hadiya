@@ -22,6 +22,7 @@
     ],
     treeTitle: "شجرتنا",
     treeNote: "كل صورة هنا وراها حكاية، ولسه في حكايات كتير جاية",
+    treeCaption: "حطيت الصور دي عشان ملناش صور مع بعض 😂",
     treePhotos: [
       { src: "photos/tree-1.jpg", caption: "" },
       { src: "photos/tree-2.jpg", caption: "" },
@@ -100,6 +101,7 @@
     setText("countdownNote", c.countdownNote);
     setText("timelineTitle", c.timelineTitle);
     setText("treeTitle", c.treeTitle);
+    setText("treeCaption", c.treeCaption);
     setText("treeNote", c.treeNote);
     setText("endText", c.ending);
     setText("credit", c.credit || "");

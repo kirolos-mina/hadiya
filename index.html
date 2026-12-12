@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Cairo:wght@300;400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=10">
+<link rel="stylesheet" href="styles.css?v=11">
 </head>
 <body>
 
@@ -98,19 +98,19 @@
     <svg class="tree" viewBox="0 0 220 372" aria-hidden="true">
       <defs>
         <linearGradient id="greenTop" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0%" stop-color="#33704e"/>
-          <stop offset="100%" stop-color="#1e4630"/>
+          <stop offset="0%" stop-color="#3a7d57"/>
+          <stop offset="100%" stop-color="#27573c"/>
         </linearGradient>
         <linearGradient id="greenMid" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0%" stop-color="#2c6344"/>
-          <stop offset="100%" stop-color="#193c28"/>
+          <stop offset="0%" stop-color="#2f6a49"/>
+          <stop offset="100%" stop-color="#1e4530"/>
         </linearGradient>
         <linearGradient id="greenLow" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0%" stop-color="#26563b"/>
-          <stop offset="100%" stop-color="#112a1c"/>
+          <stop offset="0%" stop-color="#285c40"/>
+          <stop offset="100%" stop-color="#123020"/>
         </linearGradient>
         <radialGradient id="starGlow">
-          <stop offset="0%" stop-color="#ffeeb8" stop-opacity=".55"/>
+          <stop offset="0%" stop-color="#ffeeb8" stop-opacity=".5"/>
           <stop offset="100%" stop-color="#ffeeb8" stop-opacity="0"/>
         </radialGradient>
         <radialGradient id="baubleGold" cx="35%" cy="30%" r="75%">
@@ -123,43 +123,48 @@
           <stop offset="55%" stop-color="#a5263b"/>
           <stop offset="100%" stop-color="#5e0f1d"/>
         </radialGradient>
+        <filter id="soft" x="-30%" y="-200%" width="160%" height="500%">
+          <feGaussianBlur stdDeviation="2.4"/>
+        </filter>
       </defs>
-      <circle cx="110" cy="18" r="48" fill="url(#starGlow)"/>
-      <ellipse cx="110" cy="358" rx="70" ry="9" fill="#000" opacity=".26"/>
-      <rect x="100" y="318" width="20" height="34" rx="4" fill="#4a2b18"/>
-      <rect x="100" y="318" width="7" height="34" rx="3" fill="#5d3a21"/>
-      <path d="M110.0 40.0 L172.0 132.0 L154.3 119.0 L136.6 132.0 L118.9 119.0 L101.1 132.0 L83.4 119.0 L65.7 132.0 L48.0 119.0 L48.0 132.0 Z" fill="url(#greenTop)" stroke="rgba(230,199,147,.22)" stroke-width="1"/>
-      <path d="M110.0 88.0 L206.0 218.0 L178.6 205.0 L151.1 218.0 L123.7 205.0 L96.3 218.0 L68.9 205.0 L41.4 218.0 L14.0 205.0 L14.0 218.0 Z" fill="url(#greenMid)" stroke="rgba(230,199,147,.22)" stroke-width="1"/>
-      <path d="M110.0 150.0 L242.0 322.0 L204.3 309.0 L166.6 322.0 L128.9 309.0 L91.1 322.0 L53.4 309.0 L15.7 322.0 L-22.0 309.0 L-22.0 322.0 Z" fill="url(#greenLow)" stroke="rgba(230,199,147,.22)" stroke-width="1"/>
-      <path d="M 80.0 116.0 Q 110 125.0 140.0 116.0" fill="none" stroke="rgba(240,214,160,.34)" stroke-width="1.1" stroke-dasharray="2 5" stroke-linecap="round"/>
-      <path d="M 58.0 198.0 Q 110 207.0 162.0 198.0" fill="none" stroke="rgba(240,214,160,.34)" stroke-width="1.1" stroke-dasharray="2 5" stroke-linecap="round"/>
-      <path d="M 34.0 296.0 Q 110 305.0 186.0 296.0" fill="none" stroke="rgba(240,214,160,.34)" stroke-width="1.1" stroke-dasharray="2 5" stroke-linecap="round"/>
+      <circle cx="110" cy="18" r="50" fill="url(#starGlow)"/>
+      <ellipse cx="110" cy="356" rx="72" ry="9" fill="#000" opacity=".24"/>
+      <rect x="100" y="316" width="20" height="34" rx="4" fill="#4a2b18"/>
+      <rect x="100" y="316" width="7" height="34" rx="3" fill="#5d3a21"/>
+      <path d="M110 150 L196 322 L24 322 Z" fill="url(#greenLow)" stroke="rgba(230,199,147,.20)" stroke-width="1"/>
+      <path d="M110 92 L172 218 L48 218 Z" fill="url(#greenMid)" stroke="rgba(230,199,147,.20)" stroke-width="1"/>
+      <path d="M52 220 L168 220" stroke="rgba(6,16,10,.55)" stroke-width="5" stroke-linecap="round" filter="url(#soft)"/>
+      <path d="M110 34 L150 132 L70 132 Z" fill="url(#greenTop)" stroke="rgba(230,199,147,.20)" stroke-width="1"/>
+      <path d="M74 134 L146 134" stroke="rgba(6,16,10,.55)" stroke-width="5" stroke-linecap="round" filter="url(#soft)"/>
+      <path d="M78 120 Q 110 127 142 120" fill="none" stroke="rgba(244,220,168,.42)" stroke-width="1.2" stroke-dasharray="1.5 5.5" stroke-linecap="round"/>
+      <path d="M56 206 Q 110 215 164 206" fill="none" stroke="rgba(244,220,168,.42)" stroke-width="1.2" stroke-dasharray="1.5 5.5" stroke-linecap="round"/>
+      <path d="M32 310 Q 110 321 188 310" fill="none" stroke="rgba(244,220,168,.42)" stroke-width="1.2" stroke-dasharray="1.5 5.5" stroke-linecap="round"/>
       <polygon points="110.0,2.0 113.6,12.0 124.3,12.4 115.9,18.9 118.8,29.1 110.0,23.2 101.2,29.1 104.1,18.9 95.7,12.4 106.4,12.0" fill="#f9e6b6"/>
-      <g><circle cx="110" cy="52" r="3" fill="url(#baubleGold)"/><circle cx="109.0" cy="50.9" r="0.7" fill="#fff8e2" opacity=".75"/></g>
-      <g><circle cx="96" cy="84" r="3" fill="url(#baubleRed)"/><circle cx="94.9" cy="82.8" r="0.8" fill="#ffd9d9" opacity=".55"/></g>
-      <g><circle cx="126" cy="100" r="3" fill="url(#baubleGold)"/><circle cx="125.0" cy="99.0" r="0.7" fill="#fff8e2" opacity=".75"/></g>
-      <g><circle cx="86" cy="150" r="4" fill="url(#baubleGold)"/><circle cx="84.7" cy="148.7" r="0.9" fill="#fff8e2" opacity=".75"/></g>
-      <g><circle cx="134" cy="166" r="3" fill="url(#baubleRed)"/><circle cx="132.9" cy="164.8" r="0.7" fill="#ffd9d9" opacity=".55"/></g>
-      <g><circle cx="104" cy="190" r="3" fill="url(#baubleGold)"/><circle cx="103.0" cy="189.0" r="0.7" fill="#fff8e2" opacity=".75"/></g>
-      <g><circle cx="72" cy="236" r="4" fill="url(#baubleGold)"/><circle cx="70.7" cy="234.6" r="1.0" fill="#fff8e2" opacity=".75"/></g>
-      <g><circle cx="150" cy="248" r="4" fill="url(#baubleRed)"/><circle cx="148.8" cy="246.7" r="0.8" fill="#ffd9d9" opacity=".55"/></g>
-      <g><circle cx="108" cy="268" r="3" fill="url(#baubleGold)"/><circle cx="107.0" cy="266.9" r="0.7" fill="#fff8e2" opacity=".75"/></g>
-      <g><circle cx="60" cy="292" r="3" fill="url(#baubleRed)"/><circle cx="59.0" cy="290.9" r="0.7" fill="#ffd9d9" opacity=".55"/></g>
-      <g><circle cx="162" cy="300" r="3" fill="url(#baubleGold)"/><circle cx="160.9" cy="298.8" r="0.8" fill="#fff8e2" opacity=".75"/></g>
-      <g><circle cx="100" cy="312" r="3" fill="url(#baubleGold)"/><circle cx="99.0" cy="311.0" r="0.7" fill="#fff8e2" opacity=".75"/></g>
-      <circle cx="104" cy="40" r="1.7" fill="#fff4d6" opacity=".85"/>
-      <circle cx="118" cy="66" r="1.7" fill="#fff4d6" opacity=".85"/>
-      <circle cx="80" cy="108" r="1.7" fill="#fff4d6" opacity=".85"/>
-      <circle cx="142" cy="122" r="1.7" fill="#fff4d6" opacity=".85"/>
-      <circle cx="68" cy="176" r="1.7" fill="#fff4d6" opacity=".85"/>
-      <circle cx="152" cy="190" r="1.7" fill="#fff4d6" opacity=".85"/>
-      <circle cx="92" cy="214" r="1.7" fill="#fff4d6" opacity=".85"/>
-      <circle cx="128" cy="226" r="1.7" fill="#fff4d6" opacity=".85"/>
-      <circle cx="56" cy="258" r="1.7" fill="#fff4d6" opacity=".85"/>
-      <circle cx="166" cy="266" r="1.7" fill="#fff4d6" opacity=".85"/>
-      <circle cx="84" cy="296" r="1.7" fill="#fff4d6" opacity=".85"/>
-      <circle cx="138" cy="306" r="1.7" fill="#fff4d6" opacity=".85"/>
-      <circle cx="112" cy="336" r="1.7" fill="#fff4d6" opacity=".85"/>
+      <g><circle cx="110" cy="52" r="3.0" fill="url(#baubleGold)"/><circle cx="109.0" cy="51.0" r="0.6" fill="#fff8e2" opacity=".7"/></g>
+      <g><circle cx="96" cy="86" r="3.4" fill="url(#baubleRed)"/><circle cx="94.9" cy="84.8" r="0.7" fill="#ffd9d9" opacity=".7"/></g>
+      <g><circle cx="127" cy="104" r="2.8" fill="url(#baubleGold)"/><circle cx="126.1" cy="103.0" r="0.6" fill="#fff8e2" opacity=".7"/></g>
+      <g><circle cx="88" cy="152" r="3.6" fill="url(#baubleGold)"/><circle cx="86.8" cy="150.8" r="0.7" fill="#fff8e2" opacity=".7"/></g>
+      <g><circle cx="136" cy="170" r="3.2" fill="url(#baubleRed)"/><circle cx="135.0" cy="168.9" r="0.6" fill="#ffd9d9" opacity=".7"/></g>
+      <g><circle cx="106" cy="196" r="2.8" fill="url(#baubleGold)"/><circle cx="105.1" cy="195.0" r="0.6" fill="#fff8e2" opacity=".7"/></g>
+      <g><circle cx="74" cy="238" r="3.8" fill="url(#baubleGold)"/><circle cx="72.8" cy="236.7" r="0.8" fill="#fff8e2" opacity=".7"/></g>
+      <g><circle cx="152" cy="250" r="3.4" fill="url(#baubleRed)"/><circle cx="150.9" cy="248.8" r="0.7" fill="#ffd9d9" opacity=".7"/></g>
+      <g><circle cx="110" cy="272" r="3.0" fill="url(#baubleGold)"/><circle cx="109.0" cy="271.0" r="0.6" fill="#fff8e2" opacity=".7"/></g>
+      <g><circle cx="62" cy="296" r="3.0" fill="url(#baubleRed)"/><circle cx="61.0" cy="295.0" r="0.6" fill="#ffd9d9" opacity=".7"/></g>
+      <g><circle cx="160" cy="302" r="3.2" fill="url(#baubleGold)"/><circle cx="159.0" cy="300.9" r="0.6" fill="#fff8e2" opacity=".7"/></g>
+      <g><circle cx="102" cy="316" r="2.8" fill="url(#baubleGold)"/><circle cx="101.1" cy="315.0" r="0.6" fill="#fff8e2" opacity=".7"/></g>
+      <circle cx="104" cy="40" r="1.6" fill="#fff4d6" opacity=".8"/>
+      <circle cx="119" cy="68" r="1.6" fill="#fff4d6" opacity=".8"/>
+      <circle cx="82" cy="110" r="1.6" fill="#fff4d6" opacity=".8"/>
+      <circle cx="142" cy="126" r="1.6" fill="#fff4d6" opacity=".8"/>
+      <circle cx="70" cy="178" r="1.6" fill="#fff4d6" opacity=".8"/>
+      <circle cx="152" cy="194" r="1.6" fill="#fff4d6" opacity=".8"/>
+      <circle cx="94" cy="216" r="1.6" fill="#fff4d6" opacity=".8"/>
+      <circle cx="130" cy="230" r="1.6" fill="#fff4d6" opacity=".8"/>
+      <circle cx="58" cy="260" r="1.6" fill="#fff4d6" opacity=".8"/>
+      <circle cx="166" cy="268" r="1.6" fill="#fff4d6" opacity=".8"/>
+      <circle cx="86" cy="298" r="1.6" fill="#fff4d6" opacity=".8"/>
+      <circle cx="140" cy="308" r="1.6" fill="#fff4d6" opacity=".8"/>
+      <circle cx="114" cy="338" r="1.6" fill="#fff4d6" opacity=".8"/>
     </svg>
     <div class="tree-photos" id="treePhotos"></div>
   </div>

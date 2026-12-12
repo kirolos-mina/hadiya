@@ -20,7 +20,7 @@
       { label: "أول مرة قابلتها", date: "2026-01-31" },
       { label: "أول عيد مع بعض", date: "2026-04-12" }
     ],
-    music: "music.mp3",
+    music: "music-christmas.mp3",
     ending: "كل سنة وإنت معايا ❤️",
     againLabel: "اقرأها تاني"
   };

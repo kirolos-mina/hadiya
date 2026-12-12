@@ -12,10 +12,17 @@
   "countdownNote": "وكل ثانية بتعدي بتقرّبنا أكتر",
   "timelineTitle": "تواريخ مش هتنساها",
   "timeline": [
-    { "label": "أول مرة قابلتها", "date": "2026-01-31" },
-    { "label": "أول عيد مع بعض", "date": "2026-04-12" }
+    {
+      "label": "أول مرة قابلتها",
+      "date": "2026-01-31"
+    },
+    {
+      "label": "أول عيد مع بعض",
+      "date": "2026-04-12"
+    }
   ],
-  "music": "music.mp3",
+  "music": "music-christmas.mp3",
   "ending": "كل سنة وإنت معايا ❤️",
-  "againLabel": "اقرأها تاني"
+  "againLabel": "اقرأها تاني",
+  "credit": "الموسيقى: «Silent Night» — Kevin MacLeod (incompetech.com) · رخصة CC BY 3.0"
 }

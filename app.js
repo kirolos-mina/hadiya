@@ -123,7 +123,6 @@
 
       var date = document.createElement("p");
       date.className = "tl-date";
-      date.setAttribute("dir", "ltr");
       date.textContent = item.dateLabel || fmtDate(item.date, "");
 
       card.appendChild(label);
